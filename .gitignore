@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Workspace output (用户数据，不应提交)
+workspace/*
+!workspace/.gitkeep
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Downloaded models (Whisper等)
+.cache/
+models/
+
+# Build outputs
+dist/
+build/
+*.egg-info/

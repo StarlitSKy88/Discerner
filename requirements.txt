@@ -1,0 +1,16 @@
+# Core dependencies
+yt-dlp>=2024.1.0
+requests>=2.31.0
+
+# Optional: OpenAI integration
+openai>=1.0.0
+
+# Optional: Whisper voice transcription
+# openai-whisper>=20231117
+# pydub>=0.25.1
+# soundfile>=0.12.1
+
+# Optional: Vector database
+# faiss-cpu>=1.7.0
+# sentence-transformers>=2.2.0
+# chromadb>=0.4.0

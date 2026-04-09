@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  creator-to-agent:
+    build: .
+    image: creator-to-agent:latest
+    container_name: creator-to-agent
+    volumes:
+      # 映射本地工作目录到容器内
+      - ./workspace:/app/workspace
+      # 可选：映射Cookie文件（只读）
+      # - ./config/bilibili_cookies.txt:/app/config/bilibili_cookies.txt:ro
+    environment:
+      # 可选：设置代理
+      # - HTTP_PROXY=http://host.docker.internal:7890
+      # - HTTPS_PROXY=http://host.docker.internal:7890
+    stdin_open: true  # docker run -i
+    tty: true         # docker run -t
+    restart: unless-stopped
+
+  # 可选：带有代理的配置示例
+  # creator-to-agent-proxy:
+  #   build: .
+  #   container_name: creator-to-agent-proxy
+  #   volumes:
+  #     - ./workspace:/app/workspace
+  #     - ./config/bilibili_cookies.txt:/app/config/bilibili_cookies.txt:ro
+  #   environment:
+  #     - HTTP_PROXY=http://host.docker.internal:7890
+  #     - HTTPS_PROXY=http://host.docker.internal:7890
+  #   stdin_open: true
+  #   tty: true

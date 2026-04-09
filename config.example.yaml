@@ -1,0 +1,57 @@
+# Creator-to-Agent 配置文件示例
+# 复制为 config.yaml 使用
+
+app:
+  name: "creator-to-agent"
+  version: "0.1.0"
+  workspace: "./workspace"
+  skills_dir: "~/.qclaw/skills"
+
+platforms:
+  bilibili:
+    enabled: true
+    cookies_file: "config/bilibili_cookies.txt"
+    max_videos: 200
+    request_delay: 0.5
+
+  youtube:
+    enabled: true
+    max_videos: 200
+    request_delay: 0.5
+
+  xiaohongshu:
+    enabled: false  # 预留
+    cookies_file: ""
+    max_videos: 100
+
+  zhihu:
+    enabled: false  # 预留
+    cookies_file: ""
+    max_videos: 100
+
+download:
+  max_concurrency: 3
+  retry_times: 3
+  retry_delay: 5
+  timeout: 60
+
+whisper:
+  model: "tiny"  # tiny, base, small, medium, large
+  language: "zh"
+  ffmpeg_path: "/usr/local/bin/ffmpeg"
+
+vector_db:
+  enabled: false
+  type: "json"  # json, faiss, chromadb
+  chunk_size: 500
+  chunk_overlap: 50
+
+sync:
+  auto_sync: false
+  cron_schedule: "0 9 * * *"  # 每天早上9点
+  diff_threshold: 10  # 播放量变化超过10才更新
+
+logging:
+  level: "INFO"
+  file: "logs/app.log"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

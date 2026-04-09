@@ -1,0 +1,24 @@
+# {{creator_name}} - {{topic_name}}
+
+## 触发场景
+当用户问以下类型问题时，调用此 Skill：
+- {{trigger_questions}}
+
+## 核心方法论
+{{core_framework}}
+
+## 决策清单
+{{checklist}}
+
+## 典型案例
+{{case_studies}}
+
+## 博主原话金句
+> "{{signature_quote}}"
+> 来源：{{source_video}} ({{year}})
+
+## 注意事项
+{{caveats}}
+
+## 关联 Skill
+- 关联：{{related_skills}}
